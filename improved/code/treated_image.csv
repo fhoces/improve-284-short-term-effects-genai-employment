@@ -1,0 +1,5 @@
+# The platform's own occupation labels are not in the paper. A holder of the data must map each phrase below to the platform's label(s) and write them in platform_occupation (several labels: repeat the row). Every phrase below is quoted from the paper.
+label,paper_page,platform_occupation
+"design",10,
+"image editing",10,
+"art",10,

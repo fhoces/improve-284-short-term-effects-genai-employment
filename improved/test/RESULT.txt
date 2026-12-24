@@ -1,0 +1,42 @@
+run 1: defaults
+PASS sample, occupation and treated flag equal the second calculation
+PASS panel has the same freelancer-months
+PASS jobs, income and Post x Treated equal the second calculation
+PASS controls equal the second calculation
+PASS winsorized outcomes equal the second calculation, and the limit binds
+PASS table has 5 lines, every field filled
+PASS five coefficients equal the second calculation
+PASS five clustered standard errors equal the second calculation
+PASS observations equal the second calculation
+PASS clusters equal the second calculation
+PASS observations_singletons_kept equal the second calculation
+PASS observations_singletons_dropped equal the second calculation
+run 2: the alternative of every choice, filter level at its default
+PASS sample, occupation and treated flag equal the second calculation
+PASS panel has the same freelancer-months
+PASS jobs, income and Post x Treated equal the second calculation
+PASS controls equal the second calculation
+PASS winsorized outcomes equal the second calculation, and the limit binds
+PASS table has 5 lines, every field filled
+PASS five coefficients equal the second calculation
+PASS five clustered standard errors equal the second calculation
+PASS observations equal the second calculation
+PASS clusters equal the second calculation
+PASS observations_singletons_kept equal the second calculation
+PASS observations_singletons_dropped equal the second calculation
+run 3: the alternative of every choice
+PASS sample, occupation and treated flag equal the second calculation
+PASS panel has the same freelancer-months
+PASS jobs, income and Post x Treated equal the second calculation
+PASS controls equal the second calculation
+PASS winsorized outcomes equal the second calculation, and the limit binds
+PASS table has 5 lines, every field filled
+PASS five coefficients equal the second calculation
+PASS five clustered standard errors equal the second calculation
+PASS observations equal the second calculation
+PASS clusters equal the second calculation
+PASS observations_singletons_kept equal the second calculation
+PASS observations_singletons_dropped equal the second calculation
+PASS an unknown switch value stops the run
+PASS empty treated lists stop the run
+OVERALL: passed

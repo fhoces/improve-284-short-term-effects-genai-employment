@@ -1,0 +1,12 @@
+__pycache__/
+*.pdf
+*.zip
+.DS_Store
+improved/inputs/
+improved/test/madeup/
+improved/test/run/
+improved/test/err.txt
+jobs.csv
+freelancers.csv
+panel.csv
+sample_freelancers.csv
