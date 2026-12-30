@@ -5,14 +5,14 @@
 | Study | The short-term effects of generative artificial intelligence on employment: Evidence from an online labor market |
 | Authors | Hui, Reshef and Zhou, 2024 (Organization Science 35(6), https://doi.org/10.1287/orsc.2023.18441) |
 | Version used | The authors' copy dated 12 October 2024, 37 pages, linked from https://www.orenreshef.com/research.html; the journal's online appendix of 28 August 2024 as a second source |
-| Census score before | 3 of 7: method described in detail; no code or data published |
-| Census score after | 4 of 7: the code now exists; it cannot run on the authors' data, which are not public; mark "our code, never run on the authors' data; treated occupations not in the paper" |
+| Census score before | 2 of 6: method described in detail; no code or data published |
+| Census score after | 3 of 6: the code now exists; it cannot run on the authors' data, which are not public; mark "our code, never run on the authors' data; treated occupations not in the paper" |
 | Date | 23 December 2026 |
 | Done by | Sonnet 5.5 (code), Opus 5.6 (second check and corrections), under the census project's improvement protocol |
 | Cost | 3.21 dollars at API list prices: 0.92 for the searches, the code and its checks and 2.29 for the second check and this repository |
 
 ## 1. Summary
-The authors describe their method in detail and published neither code nor data. This improvement adds R code, written from the paper, from the job histories to the five columns of the main table (Table 2, Panel A). **It has no result: the code has never been run on the authors' data, and no number of the paper has been reproduced or tested.** The score moves from 3 to 4 because the code now exists, and for no other reason.
+The authors describe their method in detail and published neither code nor data. This improvement adds R code, written from the paper, from the job histories to the five columns of the main table (Table 2, Panel A). **It has no result: the code has never been run on the authors' data, and no number of the paper has been reproduced or tested.** The score moves from 2 to 3 because the code now exists, and for no other reason.
 
 ## 2. What the authors published
 No code and no data were found. Places searched on 23 December 2026: DataCite, which registers the packages of Harvard Dataverse, openICPSR, Zenodo, Dryad and others: no candidate. GitHub, by words of the title and by the second author's name: nothing related. Zenodo, Figshare and Dryad by words of the title: nothing related. OSF refuses scripts and was not searched. The journal's online appendix holds no code, no data, no data statement and no list of occupations. The authors' and their institutions' pages, read in November 2026, link no code or data. The journal's article page refuses scripts and was not read, so a data statement there would have been missed.
